@@ -1,0 +1,3 @@
+/mnt/c/Users/lidor/Desktop/Degree/2nd year/Semester A/Advanced Programming/Assignment 3/cmake-build-debug/CMakeFiles/Assignment_3.dir
+/mnt/c/Users/lidor/Desktop/Degree/2nd year/Semester A/Advanced Programming/Assignment 3/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/lidor/Desktop/Degree/2nd year/Semester A/Advanced Programming/Assignment 3/cmake-build-debug/CMakeFiles/rebuild_cache.dir
